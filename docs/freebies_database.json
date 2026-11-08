@@ -1411,13 +1411,13 @@
       "category": "beauty",
       "source": "canadianfreestuff.com",
       "expiry": "",
-      "status": "active",
+      "status": "expired",
       "added_date": "2026-10-04",
       "provinces": [
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-01",
+      "link_checked": "2026-11-08",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1429,13 +1429,13 @@
       "category": "other",
       "source": "canadianfreestuff.com",
       "expiry": "",
-      "status": "active",
+      "status": "expired",
       "added_date": "2026-10-04",
       "provinces": [
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-01",
+      "link_checked": "2026-11-08",
       "source_url": "https://www.canadianfreestuff.com/samplesource-canada-free-sample/",
       "url_resolved": false
     },
@@ -1453,7 +1453,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-01",
+      "link_checked": "2026-11-08",
       "source_url": "https://www.canadianfreestuff.com/onetouch-canada-free-sample/",
       "url_resolved": false
     },
@@ -1471,7 +1471,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-01",
+      "link_checked": "2026-11-08",
       "source_url": "https://www.canadianfreestuff.com/social-nature-canada-free-samples/",
       "url_resolved": true
     },
@@ -1489,7 +1489,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-01",
+      "link_checked": "2026-11-08",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1507,7 +1507,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-01",
+      "link_checked": "2026-11-08",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1525,7 +1525,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-01",
+      "link_checked": "2026-11-08",
       "source_url": "https://www.canadianfreestuff.com/renew-canada-free-sample/",
       "url_resolved": false
     },
@@ -1543,11 +1543,47 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-01",
+      "link_checked": "2026-11-08",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
+      "url_resolved": true
+    },
+    {
+      "id": "cfs-butterly-canada-free-opportunities-free-sixteen-gr",
+      "name": "Butterly Canada Free Opportunities- FREE Sixteen Grains Pancake Mix and Pizza Dough Mix / KFI Karahi Chicken / Vida by PADERNO Cookset /Spin Master Toys!",
+      "description": "Butterly Canada Free Opportunities- FREE Sixteen Grains Pancake Mix and Pizza Dough Mix / KFI Karahi Chicken / Vida by PADERNO Cookset /Spin Master Toys!",
+      "url": "https://butterly.com/en/sixteengrains/survey/1e4XgO",
+      "category": "restaurant",
+      "source": "canadianfreestuff.com",
+      "expiry": "",
+      "status": "active",
+      "added_date": "2026-11-08",
+      "provinces": [
+        "ALL"
+      ],
+      "link_valid": true,
+      "link_checked": "2026-11-08",
+      "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
+      "url_resolved": true
+    },
+    {
+      "id": "cfs-pureology-free-sample-of-hydrate-shampoo-condition",
+      "name": "Pureology FREE SAMPLE of Hydrate Shampoo & Conditioner -GO!!",
+      "description": "Pureology FREE SAMPLE of Hydrate Shampoo & Conditioner -GO!!",
+      "url": "https://forms2.topboxexperience.com/s3/Pureology-Hydrate-Shampoo-Conditioner-Sampling-Q5293",
+      "category": "beauty",
+      "source": "canadianfreestuff.com",
+      "expiry": "",
+      "status": "active",
+      "added_date": "2026-11-08",
+      "provinces": [
+        "ALL"
+      ],
+      "link_valid": true,
+      "link_checked": "2026-11-08",
+      "source_url": "https://www.canadianfreestuff.com/pureology-canada-free-sample/",
       "url_resolved": true
     }
   ],
-  "last_updated": "2026-11-01",
+  "last_updated": "2026-11-08",
   "total_freebies": 10
 }

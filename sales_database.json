@@ -3,11 +3,11 @@
     {
       "id": "tiptop-sale-0",
       "store": "Tip Top Tailor",
-      "description": "30% Off",
+      "description": "40% Off",
       "detail": "",
       "category": "Menswear",
       "url": "https://www.tiptop.ca/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -17,7 +17,7 @@
       "detail": "",
       "category": "Menswear",
       "url": "https://www.tiptop.ca/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -27,107 +27,117 @@
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "reitmans-sale-1",
       "store": "Reitmans",
-      "description": "40% OFF BOTTOMS & BELTS 20% OFF EVERYTHING ELSE (ALMOST) 40% OFF B",
+      "description": "30% OFF EVERYTHING (ALMOST) TOPS STARTING AT $29.99 BOTTOMS",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "reitmans-sale-2",
       "store": "Reitmans",
-      "description": "THING ELSE (ALMOST) 40% OFF BOTTOMS & BELTS 20% OFF EVERYTHING ELSE (ALMOST)",
+      "description": "STARTING AT $29.99 30% OFF EVERYTHING (ALMOST) TOPS STARTING AT $29.99 BOTTOMS",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "reitmans-sale-3",
       "store": "Reitmans",
-      "description": "40% OFF BOTTOMS & BELTS 20% OFF EVERYTHING ELSE",
+      "description": "30% OFF EVERYTHING (ALMOST) TOPS STARTING AT $2",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "reitmans-sale-4",
       "store": "Reitmans",
-      "description": "OFF BOTTOMS & BELTS 20% OFF EVERYTHING ELSE (ALMOST) 40% OFF BOTTOM",
+      "description": "STARTING AT $29.99 30% OFF EVERYTHING (ALMOST) TOPS STARTING AT $2",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "reitmans-sale-5",
       "store": "Reitmans",
-      "description": "THING ELSE (ALMOST) 40% OFF BOTTOMS & BELTS 20% OFF EVERYTHING ELSE",
+      "description": "30% OFF EVERYTHING (ALMOST)",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "rwandco-sale-0",
       "store": "RW&CO",
-      "description": "30% Off Regular-priced Merchandise",
+      "description": "30% off Outerwear & Winter Accessories 30% Off Sweaters & Sweater Dresses 30% off",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "rwandco-sale-1",
       "store": "RW&CO",
-      "description": "30% Off Regular-priced Merchandise Offer valid in-store",
+      "description": "s & Sweater Dresses 30% off Outerwear & Winter Accessories 30% Off Sweaters & Sweater Dresses",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "rwandco-sale-2",
       "store": "RW&CO",
-      "description": "30% Off Regular-priced Merchandise Offer valid",
+      "description": "30% off Outerwear & Winter Accessories 30% Off",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "rwandco-sale-3",
       "store": "RW&CO",
-      "description": "WAIT, WHAT? 30% off Regular-priced merchandise Shop Now",
+      "description": "Winter Accessories 30% Off Sweaters & Sweater Dresses 30% off Oute",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "rwandco-sale-4",
       "store": "RW&CO",
-      "description": "WAIT, WHAT? 30% off Regular-priced merchandise",
+      "description": "s & Sweater Dresses 30% off Outerwear & Winter Accessories 30% Off",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
+      "status": "active"
+    },
+    {
+      "id": "rwandco-sale-5",
+      "store": "RW&CO",
+      "description": "Winter Accessories 30% Off Sweaters & Sweater Dresses",
+      "detail": "",
+      "category": "Clothing",
+      "url": "https://www.rw-co.com/collections/sale",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -137,7 +147,7 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -147,17 +157,17 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "threeships-sale-2",
       "store": "Three Ships Beauty",
-      "description": "Shop The Sale: 30% off Sitewide",
+      "description": "Black Friday: 30% off Sitewide",
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -167,27 +177,7 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-01",
-      "status": "active"
-    },
-    {
-      "id": "threeships-sale-4",
-      "store": "Three Ships Beauty",
-      "description": "Everything\u2019s 30% off",
-      "detail": "",
-      "category": "Beauty",
-      "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-01",
-      "status": "active"
-    },
-    {
-      "id": "threeships-sale-5",
-      "store": "Three Ships Beauty",
-      "description": "xclusive perks, and 15% off your first order.",
-      "detail": "",
-      "category": "Beauty",
-      "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -197,7 +187,7 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -207,47 +197,47 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "thrive-sale-2",
       "store": "Thrive Causemetics",
-      "description": "ny eye product, get 40% off Infinity Waterproof\u2122 Eyeliner or Infinity Waterproof\u2122 Liqui",
+      "description": "Gift Guide is here. Save up to 20%. Limited edition Brilliant Eye Brighten",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "thrive-sale-3",
       "store": "Thrive Causemetics",
-      "description": "ny eye product, get 40% off Infinity Waterproof\u2122 Eyeliner or Infini",
+      "description": "Guide is here. Save up to 20%. Limited edition Brilliant Eye Brighten",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "thrive-sale-4",
       "store": "Thrive Causemetics",
-      "description": "Gift Guide is here. Save up to 20%. 2 new colorways, same easy to use pale",
+      "description": "Gift Guide is here. Save up to 20%.",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "thrive-sale-5",
       "store": "Thrive Causemetics",
-      "description": "Play Pause Save 40% on our Infinity Waterproof\u2122 Eyeliner wi",
+      "description": "Guide is here. Save up to 20%.",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -257,47 +247,57 @@
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "softmoc-sale-1",
       "store": "SoftMoc",
-      "description": "Extra 10% Off Clearance Items! Only 72 Hours! Some exclusions apply",
+      "description": "Sale $35.99 70% Off",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "softmoc-sale-2",
       "store": "SoftMoc",
-      "description": "| Shop Now Extra 10% Off Clearance Items! Only 72 Hours! Some exclusions apply",
+      "description": "70% Off",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "softmoc-sale-3",
       "store": "SoftMoc",
-      "description": "Extra 10% Off Clearance Items! Only 72 Hours! Some e",
+      "description": "Sale $29.99 70% Off",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "softmoc-sale-4",
       "store": "SoftMoc",
-      "description": "| Shop Now Extra 10% Off Clearance Items! Only 72 Hours! Some e",
+      "description": "Sale $52.49 50% Off",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
+      "status": "active"
+    },
+    {
+      "id": "softmoc-sale-5",
+      "store": "SoftMoc",
+      "description": "50% Off",
+      "detail": "",
+      "category": "Footwear",
+      "url": "https://www.softmoc.com/ca/clearance",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -306,68 +306,78 @@
       "description": "Buy 2 Bras, Get 15% off",
       "detail": "",
       "category": "Women's Clothing",
-      "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-01",
+      "url": "https://knix.ca/",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "knix-sale-1",
       "store": "Knix",
-      "description": "Knix HQ Picks: 15% off Revolution Scoop Bra",
+      "description": "Knix HQ Picks: 15% off Super Leakproof\u00ae Dream Short\u2122",
       "detail": "",
       "category": "Women's Clothing",
-      "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-01",
+      "url": "https://knix.ca/",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "knix-sale-2",
       "store": "Knix",
-      "description": "Fall Savings: Up to 75% off, quantities limited",
+      "description": "Buy 2 Bras, Save 15%",
       "detail": "",
       "category": "Women's Clothing",
-      "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-01",
+      "url": "https://knix.ca/",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "knix-sale-3",
       "store": "Knix",
-      "description": "ion Buy 2 Bras, Get 15% off Knix HQ Picks: 15% off Revolution Scoop Bra Contact C",
+      "description": "ion Buy 2 Bras, Get 15% off Knix HQ Picks: 15% off Super Leakproof\u00ae Dream Short\u2122",
       "detail": "",
       "category": "Women's Clothing",
-      "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-01",
+      "url": "https://knix.ca/",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "knix-sale-4",
       "store": "Knix",
-      "description": "off Knix HQ Picks: 15% off Revolution Scoop Bra Contact Contact Returns & Exchanges Shipping Information FAQS Contact Us Store Location About Us Contact Us Rewards Join Our Rewards Program Earn",
+      "description": "off Knix HQ Picks: 15% off Super Leakproof\u00ae Dream Short\u2122 Contact Contact Returns &",
       "detail": "",
       "category": "Women's Clothing",
-      "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-01",
+      "url": "https://knix.ca/",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
       "id": "knix-sale-5",
       "store": "Knix",
-      "description": "ion Buy 2 Bras, Get 15% off Knix HQ Picks: 15% off Revolution Scoop",
+      "description": "ion Buy 2 Bras, Get 15% off Knix HQ Picks: 15% off Super Leakproof\u00ae",
       "detail": "",
       "category": "Women's Clothing",
-      "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-01",
+      "url": "https://knix.ca/",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
-      "id": "callitspring-sale-general",
+      "id": "callitspring-sale-0",
       "store": "Call It Spring",
-      "description": "Sale on now at Call It Spring",
+      "description": "TED TIME ONLY Extra 25% Off Sale Styles* SHOP WOMEN'S SHOP MEN'S",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.callitspring.com/collections/sale",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
+      "status": "active"
+    },
+    {
+      "id": "callitspring-sale-1",
+      "store": "Call It Spring",
+      "description": "Extra 25% Off Sale Styles*",
+      "detail": "",
+      "category": "Footwear",
+      "url": "https://www.callitspring.com/collections/sale",
+      "scraped_date": "2026-11-08",
       "status": "active"
     },
     {
@@ -377,12 +387,12 @@
       "detail": "",
       "category": "Menswear",
       "url": "https://www.mooresclothing.ca/c/sale/all-clearance",
-      "scraped_date": "2026-11-01",
+      "scraped_date": "2026-11-08",
       "status": "active"
     }
   ],
-  "last_updated": "2026-11-01",
-  "total_sales": 38,
+  "last_updated": "2026-11-08",
+  "total_sales": 39,
   "stores": [
     "Tip Top Tailor",
     "Mark's",
