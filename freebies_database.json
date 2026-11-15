@@ -1447,13 +1447,13 @@
       "category": "other",
       "source": "canadianfreestuff.com",
       "expiry": "",
-      "status": "active",
+      "status": "expired",
       "added_date": "2026-10-11",
       "provinces": [
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-08",
+      "link_checked": "2026-11-15",
       "source_url": "https://www.canadianfreestuff.com/onetouch-canada-free-sample/",
       "url_resolved": false
     },
@@ -1465,13 +1465,13 @@
       "category": "food",
       "source": "canadianfreestuff.com",
       "expiry": "",
-      "status": "active",
+      "status": "expired",
       "added_date": "2026-10-11",
       "provinces": [
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-08",
+      "link_checked": "2026-11-15",
       "source_url": "https://www.canadianfreestuff.com/social-nature-canada-free-samples/",
       "url_resolved": true
     },
@@ -1489,7 +1489,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-08",
+      "link_checked": "2026-11-15",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1507,7 +1507,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-08",
+      "link_checked": "2026-11-15",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1525,7 +1525,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-08",
+      "link_checked": "2026-11-15",
       "source_url": "https://www.canadianfreestuff.com/renew-canada-free-sample/",
       "url_resolved": false
     },
@@ -1543,7 +1543,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-08",
+      "link_checked": "2026-11-15",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1561,7 +1561,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-08",
+      "link_checked": "2026-11-15",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1579,11 +1579,29 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-08",
+      "link_checked": "2026-11-15",
       "source_url": "https://www.canadianfreestuff.com/pureology-canada-free-sample/",
+      "url_resolved": true
+    },
+    {
+      "id": "cfs-butterly-canada-free-opportunities-free-raffaello-",
+      "name": "Butterly Canada Free Opportunities- FREE Raffaello Coconut Almond Pralines / Taste of Ukraine Perogies / Sixteen Grains Pancake Mix  /Spin Master Toys!",
+      "description": "Butterly Canada Free Opportunities- FREE Raffaello Coconut Almond Pralines / Taste of Ukraine Perogies / Sixteen Grains Pancake Mix  /Spin Master Toys!",
+      "url": "https://butterly.com/en/ferrerorocher/survey/l97nkh",
+      "category": "other",
+      "source": "canadianfreestuff.com",
+      "expiry": "",
+      "status": "active",
+      "added_date": "2026-11-15",
+      "provinces": [
+        "ALL"
+      ],
+      "link_valid": true,
+      "link_checked": "2026-11-15",
+      "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     }
   ],
-  "last_updated": "2026-11-08",
-  "total_freebies": 10
+  "last_updated": "2026-11-15",
+  "total_freebies": 9
 }
