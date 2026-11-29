@@ -3,21 +3,21 @@
     {
       "id": "tiptop-sale-0",
       "store": "Tip Top Tailor",
-      "description": "50% Off",
+      "description": "30% Off",
       "detail": "",
       "category": "Menswear",
       "url": "https://www.tiptop.ca/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "tiptop-sale-1",
       "store": "Tip Top Tailor",
-      "description": "40% Off",
+      "description": "50% Off",
       "detail": "",
       "category": "Menswear",
       "url": "https://www.tiptop.ca/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
@@ -27,57 +27,57 @@
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "reitmans-sale-1",
       "store": "Reitmans",
-      "description": "BLACK FRIDAY | 30% OFF Coats & Winter Accessories BLACK FRIDAY | Hyba Sets Starting at $39.99 BLACK FRI",
+      "description": "+ EXTRA 30% OFF",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "reitmans-sale-2",
       "store": "Reitmans",
-      "description": "9.99 BLACK FRIDAY | 30% Off Dresses BLACK FRIDAY | 30% OFF Coats & Winter Accessories BLA",
+      "description": "BLACK FRIDAY | 50% OFF Tops BLACK FRIDAY | 40% OFF Everything Else* BLACK FRIDAY",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "reitmans-sale-3",
       "store": "Reitmans",
-      "description": "sses BLACK FRIDAY | 30% OFF Coats & Winter Accessories BLACK FRIDAY | Hyba Sets Starting at $39.99 BLACK FRI",
+      "description": "Tops BLACK FRIDAY | 40% OFF Everything Else* BLACK FRIDAY | 50% OFF Tops BLACK FRID",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "reitmans-sale-4",
       "store": "Reitmans",
-      "description": "9.99 BLACK FRIDAY | 30% Off Dresses",
+      "description": "lse* BLACK FRIDAY | 50% OFF Tops BLACK FRIDAY | 40% OFF Everything Else*",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "reitmans-sale-5",
       "store": "Reitmans",
-      "description": "BLACK FRIDAY | 30% OFF Coats & Winter Accessories BLACK FRIDAY",
+      "description": "Tops BLACK FRIDAY | 40% OFF Everything Else*",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
@@ -87,7 +87,7 @@
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
@@ -97,47 +97,47 @@
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "rwandco-sale-2",
       "store": "RW&CO",
-      "description": "40% Off Tops & Accessories 40% off Outerwear 40% Off Tops & Accessori",
+      "description": "egular-priced Items Up to 30% Off Brands Black Friday Is Now Live: 40% Of",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "rwandco-sale-3",
       "store": "RW&CO",
-      "description": "s 40% off Outerwear 40% Off Tops & Accessories 40% off Outerwear",
+      "description": "egular-priced Items Up to 30% Off Brands",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "rwandco-sale-4",
       "store": "RW&CO",
-      "description": "40% Off Tops & Accessories 40% off Outerwear 40",
+      "description": "Friday Is Now Live: 40% Off Regular-priced Items Up to 30% Off Brands Black",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "rwandco-sale-5",
       "store": "RW&CO",
-      "description": "Tops & Accessories 40% off Outerwear 40% Off Tops & Accessories 40",
+      "description": "-priced Items Up to 30% Off Brands Black Friday Is Now Live: 40% Off Regular-priced Items Up to 30%",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
@@ -147,47 +147,57 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "threeships-sale-1",
       "store": "Three Ships Beauty",
-      "description": "30% off sitewide, on now! Get a free Cold Press Stainles",
+      "description": "Black Friday: 30% off sitewide",
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "threeships-sale-2",
       "store": "Three Ships Beauty",
-      "description": "30% off sitewide, on now! Get a free Cold Press",
+      "description": "30% off sitewide, on now! Get a free Cold Press Stainles",
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "threeships-sale-3",
       "store": "Three Ships Beauty",
-      "description": "or toner) to unlock 30% off",
+      "description": "30% off sitewide, on now! Get a free Cold Press",
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "threeships-sale-4",
       "store": "Three Ships Beauty",
+      "description": "or toner) to unlock 30% off",
+      "detail": "",
+      "category": "Beauty",
+      "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
+      "scraped_date": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "id": "threeships-sale-5",
+      "store": "Three Ships Beauty",
       "description": "iday Skincare Sale: 30% off Sitewide",
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
@@ -197,7 +207,7 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
@@ -207,47 +217,47 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "thrive-sale-2",
       "store": "Thrive Causemetics",
-      "description": "Gift Guide is here. Save up to 20%. Limited edition Brilliant Eye Brighten",
+      "description": "promo Details 20% off sitewide and free shipping on all orders $49+ valid from 11/25/26 9:00 PM PST thr",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "thrive-sale-3",
       "store": "Thrive Causemetics",
-      "description": "Guide is here. Save up to 20%. Limited edition Brilliant Eye Brighten",
+      "description": "promo Details 20% off sitewide and free shipping on all order",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "thrive-sale-4",
       "store": "Thrive Causemetics",
-      "description": "Gift Guide is here. Save up to 20%.",
+      "description": "Play Pause 20% Off Sitewide + a Free Brilliant Eye Brightener\u2122 with",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "thrive-sale-5",
       "store": "Thrive Causemetics",
-      "description": "Guide is here. Save up to 20%.",
+      "description": "Play Pause 20% Off Sitewide + a Free Brilliant Eye Brighte",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
@@ -257,117 +267,117 @@
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "softmoc-sale-1",
       "store": "SoftMoc",
-      "description": "33% OFF UGG Classic Micro | Shop Now Pre-Black Friday. The Deals",
+      "description": "CYBER MONDAY SALE! Up to 70% Off | Shop Now UGG. 40% Off select styles",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "softmoc-sale-2",
       "store": "SoftMoc",
-      "description": "Deals Just Dropped 20% Off HOKA Bondi 9 | Shop Now 33% OFF UGG Classic Micro |",
+      "description": "icks + Crazy Deals. Up to 70% Off | Shop Now CYBER MONDAY SALE! Up to 7",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "softmoc-sale-3",
       "store": "SoftMoc",
-      "description": "ondi 9 | Shop Now 33% OFF UGG Classic Micro | Shop Now \u2715",
+      "description": "CYBER MONDAY SALE! Up to 70% Off | Shop Now \u2715",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "softmoc-sale-4",
       "store": "SoftMoc",
-      "description": "33% OFF UGG Classic Micro | Shop Now Pre-Blac",
+      "description": "MONDAY SALE! Up to 70% Off | Shop Now UGG. 40% Off select styles!",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "softmoc-sale-5",
       "store": "SoftMoc",
-      "description": "Deals Just Dropped 20% Off HOKA Bondi 9 | Shop Now 33% OFF UGG C",
+      "description": "f | Shop Now UGG. 40% Off select styles! | Shop Now Hot Kicks + Crazy Deals.",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "knix-sale-0",
       "store": "Knix",
-      "description": "Extra 10% off Underwear Packs",
+      "description": "ack Friday Weekend: 30% off* Sitewide",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "knix-sale-1",
       "store": "Knix",
-      "description": "ENDS TONIGHT: 25% off All Bras",
+      "description": "Ends Tomorrow: 15% off Mini Dream Boxer\u2122",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "knix-sale-2",
       "store": "Knix",
-      "description": "Friday Starts Now: Up to 50% off everything",
+      "description": "Last Call: up to 75% off",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "knix-sale-3",
       "store": "Knix",
-      "description": "y Starts Now: Up to 50% off everything",
+      "description": "Up to 50% off Mystery Packs",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "knix-sale-4",
       "store": "Knix",
-      "description": "Weekend Only: Extra 15% off Orders $200+",
+      "description": "wide Ends Tomorrow: 15% off Mini Dream Boxer\u2122 Contact Contact Returns & Exchanges Sh",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
       "id": "knix-sale-5",
       "store": "Knix",
-      "description": "Last Call: up to 75% off",
+      "description": "ack Friday Weekend: 30% off* Sitewide Ends Tomorrow: 15% off Mini D",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
@@ -377,7 +387,7 @@
       "detail": "",
       "category": "Footwear",
       "url": "https://www.callitspring.com/collections/sale",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     },
     {
@@ -387,12 +397,12 @@
       "detail": "",
       "category": "Menswear",
       "url": "https://www.mooresclothing.ca/c/sale/all-clearance",
-      "scraped_date": "2026-11-22",
+      "scraped_date": "2026-11-29",
       "status": "active"
     }
   ],
-  "last_updated": "2026-11-22",
-  "total_sales": 39,
+  "last_updated": "2026-11-29",
+  "total_sales": 40,
   "stores": [
     "Tip Top Tailor",
     "Mark's",
