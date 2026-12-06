@@ -1537,13 +1537,13 @@
       "category": "food",
       "source": "canadianfreestuff.com",
       "expiry": "",
-      "status": "active",
+      "status": "expired",
       "added_date": "2026-11-01",
       "provinces": [
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-29",
+      "link_checked": "2026-12-06",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1561,7 +1561,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-29",
+      "link_checked": "2026-12-06",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1579,7 +1579,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-29",
+      "link_checked": "2026-12-06",
       "source_url": "https://www.canadianfreestuff.com/pureology-canada-free-sample/",
       "url_resolved": true
     },
@@ -1597,7 +1597,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-29",
+      "link_checked": "2026-12-06",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1615,7 +1615,7 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-29",
+      "link_checked": "2026-12-06",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     },
@@ -1633,11 +1633,29 @@
         "ALL"
       ],
       "link_valid": true,
-      "link_checked": "2026-11-29",
+      "link_checked": "2026-12-06",
+      "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
+      "url_resolved": true
+    },
+    {
+      "id": "cfs-butterly-canada-free-opportunities-free-contigo-au",
+      "name": "Butterly Canada Free Opportunities- FREE Contigo AutoSeal & SnapSeal Drinkware / Bold Blendz Protein Flour / MasterCraft PRO Drill Bit Sharpener",
+      "description": "Butterly Canada Free Opportunities- FREE Contigo AutoSeal & SnapSeal Drinkware / Bold Blendz Protein Flour / MasterCraft PRO Drill Bit Sharpener",
+      "url": "https://butterly.com/en/contigocanada/survey/M69Iyl",
+      "category": "food",
+      "source": "canadianfreestuff.com",
+      "expiry": "",
+      "status": "active",
+      "added_date": "2026-12-06",
+      "provinces": [
+        "ALL"
+      ],
+      "link_valid": true,
+      "link_checked": "2026-12-06",
       "source_url": "https://www.canadianfreestuff.com/butterly-canada/",
       "url_resolved": true
     }
   ],
-  "last_updated": "2026-11-29",
-  "total_freebies": 8
+  "last_updated": "2026-12-06",
+  "total_freebies": 7
 }
