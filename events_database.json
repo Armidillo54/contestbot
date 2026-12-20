@@ -31,81 +31,6 @@
       "status": "active"
     },
     {
-      "id": "quayle-20261213-12-days-of-christmas-day-8-get-your-elf-",
-      "name": "12 Days of Christmas\\, Day 8 Get Your Elf On Elf on the Shelf Day",
-      "date": "2026-12-13",
-      "end_date": "2026-12-14",
-      "time": "",
-      "venue": "Quayle\u2019s Brewery\\, 4567 12 Line N\\, Coldwater\\, Ontario\\, L0K 1E0\\, Canada",
-      "category": "other",
-      "price": "See event",
-      "url": "https://quaylesbrewery.ca/twzfxferj1zbaknspai3/12-days-of-christmas-day-8-get-your-elf-on-elf-on-the-shelf-day/",
-      "description": "",
-      "source": "quaylesbrewery.com",
-      "scraped_date": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "quayle-20261217-12-days-of-christmas-day-9-merry-bright-",
-      "name": "12 Days of Christmas\\, Day 9 Merry & Bright Night",
-      "date": "2026-12-17",
-      "end_date": "2026-12-18",
-      "time": "",
-      "venue": "Quayle\u2019s Brewery\\, 4567 12 Line N\\, Coldwater\\, Ontario\\, L0K 1E0\\, Canada",
-      "category": "other",
-      "price": "See event",
-      "url": "https://quaylesbrewery.ca/twzfxferj1zbaknspai3/12-days-of-christmas-day-9-merry-bright-night/",
-      "description": "",
-      "source": "quaylesbrewery.com",
-      "scraped_date": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "quayle-20261217-gen-cyr",
-      "name": "Gen Cyr",
-      "date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "time": "",
-      "venue": "Quayle\u2019s Brewery\\, 4567 12 Line N\\, Coldwater\\, Ontario\\, L0K 1E0\\, Canada",
-      "category": "other",
-      "price": "See event",
-      "url": "https://quaylesbrewery.ca/twzfxferj1zbaknspai3/gen-cyr/",
-      "description": "Thu December 17\\n5-8\\nGen Cyr",
-      "source": "quaylesbrewery.com",
-      "scraped_date": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "quayle-20261218-12-days-of-christmas-day-10-ugly-christm",
-      "name": "12 Days of Christmas\\, Day 10 Ugly Christmas Sweater Day",
-      "date": "2026-12-18",
-      "end_date": "2026-12-19",
-      "time": "",
-      "venue": "Quayle\u2019s Brewery\\, 4567 12 Line N\\, Coldwater\\, Ontario\\, L0K 1E0\\, Canada",
-      "category": "other",
-      "price": "See event",
-      "url": "https://quaylesbrewery.ca/twzfxferj1zbaknspai3/12-days-of-christmas-day-10-ugly-christmas-sweater-day/",
-      "description": "",
-      "source": "quaylesbrewery.com",
-      "scraped_date": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "quayle-20261218-sydney-riley",
-      "name": "Sydney Riley",
-      "date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "time": "",
-      "venue": "Quayle\u2019s Brewery\\, 4567 12 Line N\\, Coldwater\\, Ontario\\, L0K 1E0\\, Canada",
-      "category": "other",
-      "price": "See event",
-      "url": "https://quaylesbrewery.ca/twzfxferj1zbaknspai3/sydney-riley-2/",
-      "description": "Fri December 18\\n5-8\\nSydney Riley\\n\\n\\n\\n",
-      "source": "quaylesbrewery.com",
-      "scraped_date": "2026-11-29",
-      "status": "active"
-    },
-    {
       "id": "quayle-20261219-12-days-of-christmas-day-11-santa-paws-i",
       "name": "12 Days of Christmas\\, Day 11 Santa Paws Is Coming to Town",
       "date": "2026-12-19",
@@ -116,21 +41,6 @@
       "price": "See event",
       "url": "https://quaylesbrewery.ca/twzfxferj1zbaknspai3/12-days-of-christmas-day-11-santa-paws-is-coming-to-town/",
       "description": "",
-      "source": "quaylesbrewery.com",
-      "scraped_date": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "id": "quayle-20261219-darcy-windover",
-      "name": "Darcy Windover",
-      "date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "time": "",
-      "venue": "Quayle\u2019s Brewery\\, 4567 12 Line N\\, Coldwater\\, Ontario\\, L0K 1E0\\, Canada",
-      "category": "other",
-      "price": "See event",
-      "url": "https://quaylesbrewery.ca/twzfxferj1zbaknspai3/darcy-windover/",
-      "description": "Sat December 19\\n5-8\\nDarcy Windover",
       "source": "quaylesbrewery.com",
       "scraped_date": "2026-11-29",
       "status": "active"
@@ -211,6 +121,6 @@
       "status": "active"
     }
   ],
-  "last_updated": "2026-12-14",
-  "total_events": 14
+  "last_updated": "2026-12-20",
+  "total_events": 8
 }

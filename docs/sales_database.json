@@ -3,41 +3,21 @@
     {
       "id": "tiptop-sale-0",
       "store": "Tip Top Tailor",
-      "description": "40% Off",
+      "description": "50% Off",
       "detail": "",
       "category": "Menswear",
       "url": "https://www.tiptop.ca/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "tiptop-sale-1",
       "store": "Tip Top Tailor",
-      "description": "50% Off",
+      "description": "30% Off",
       "detail": "",
       "category": "Menswear",
       "url": "https://www.tiptop.ca/collections/sale",
-      "scraped_date": "2026-12-14",
-      "status": "active"
-    },
-    {
-      "id": "tiptop-sale-2",
-      "store": "Tip Top Tailor",
-      "description": "67% Off",
-      "detail": "",
-      "category": "Menswear",
-      "url": "https://www.tiptop.ca/collections/sale",
-      "scraped_date": "2026-12-14",
-      "status": "active"
-    },
-    {
-      "id": "tiptop-sale-3",
-      "store": "Tip Top Tailor",
-      "description": "57% Off",
-      "detail": "",
-      "category": "Menswear",
-      "url": "https://www.tiptop.ca/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -47,57 +27,57 @@
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "reitmans-sale-1",
       "store": "Reitmans",
-      "description": "FLASH SALE | 40% OFF Everything (Almost) + FREE SHIPPING",
+      "description": "40% OFF TOPS 50% OFF COATS & JACKETS 50% OFF ACCESSORIE",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "reitmans-sale-2",
       "store": "Reitmans",
-      "description": "Home / Sale SALE UP TO 60% OFF Shop by size: XXS XS S M L XL XXL 2X 3X",
+      "description": "OFF COATS & JACKETS 50% OFF ACCESSORIES 40% OFF TOPS 50% OFF COATS & JACKETS 50% O",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "reitmans-sale-3",
       "store": "Reitmans",
-      "description": "e / Sale SALE UP TO 60% OFF Shop by size: XXS XS S M L XL XXL 2X 3X SALE BOTTOMS",
+      "description": "SORIES 40% OFF TOPS 50% OFF COATS & JACKETS 50% OFF ACCESSORIES",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "reitmans-sale-4",
       "store": "Reitmans",
-      "description": "Home / Sale SALE UP TO 60% OFF Shop by size: XXS XS S M L XL XXL 2",
+      "description": "40% OFF TOPS 50% OFF COATS & JACKETS 50% OFF AC",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "reitmans-sale-5",
       "store": "Reitmans",
-      "description": "e / Sale SALE UP TO 60% OFF Shop by size: XXS XS S M L XL XXL 2X 3X",
+      "description": "40% OFF TOPS 50% OFF COATS & JACKETS 50% OFF ACCESSORIES 40%",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://www.reitmans.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -107,7 +87,7 @@
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -117,47 +97,47 @@
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "rwandco-sale-2",
       "store": "RW&CO",
-      "description": "Yes, really. 30% Off Regular-priced Items 40% Off Coats & Winter Acc",
+      "description": "40% Off Sweaters 30% Off Regular-priced Items 40% Off Coats",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "rwandco-sale-3",
       "store": "RW&CO",
-      "description": "egular-priced Items 40% Off Coats & Winter Accessories Select Sweaters, Shirts & Tops Starting at 39.90 each Y",
+      "description": "egular-priced Items 40% Off Coats & Winter Accessories 40% Off Sweaters 30% Off Regular-priced It",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "rwandco-sale-4",
       "store": "RW&CO",
-      "description": "0 each Yes, really. 30% Off Regular-priced Items 40% Off Coats & Winter Acc",
+      "description": "es 40% Off Sweaters 30% Off Regular-priced Items 40% Off Coats & Winter Acc",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "rwandco-sale-5",
       "store": "RW&CO",
-      "description": "egular-priced Items 40% Off Coats & Winter Accessories Select Sweaters, Shirts & Tops Starting at 39.90 each",
+      "description": "egular-priced Items 40% Off Coats & Winter Accessories",
       "detail": "",
       "category": "Clothing",
       "url": "https://www.rw-co.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -167,7 +147,7 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -177,17 +157,47 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "threeships-sale-2",
       "store": "Three Ships Beauty",
-      "description": "nday Skincare Sale: 30% off Sitewide",
+      "description": "Winter Sale: Up to 50% off",
       "detail": "",
       "category": "Beauty",
       "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "id": "threeships-sale-3",
+      "store": "Three Ships Beauty",
+      "description": "Get up to 50% off exclusive items for a limited time only",
+      "detail": "",
+      "category": "Beauty",
+      "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
+      "scraped_date": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "id": "threeships-sale-4",
+      "store": "Three Ships Beauty",
+      "description": "Get up to 50% off exclusive items for a limited time only, while supplies last.",
+      "detail": "",
+      "category": "Beauty",
+      "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
+      "scraped_date": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "id": "threeships-sale-5",
+      "store": "Three Ships Beauty",
+      "description": "Get up to 50% off exclusive items for a limited time",
+      "detail": "",
+      "category": "Beauty",
+      "url": "https://www.threeshipsbeauty.com/collections/shop-the-sale",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -197,7 +207,7 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -207,47 +217,47 @@
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "thrive-sale-2",
       "store": "Thrive Causemetics",
-      "description": "promo Details 20% off sitewide and free shipping on all orders $49+ valid from 12/11/26 9:00 PM PST thr",
+      "description": "Gift Guide is here. Save up to 20%. Limited edition Brilliant Eye Brighten",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "thrive-sale-3",
       "store": "Thrive Causemetics",
-      "description": "promo Details 20% off sitewide and free shipping on all order",
+      "description": "Guide is here. Save up to 20%. Limited edition Brilliant Eye Brighten",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "thrive-sale-4",
       "store": "Thrive Causemetics",
-      "description": "Play Pause 20% OFF SITEWIDE. Use code SURPRISE20 at checkout. See t",
+      "description": "Gift Guide is here. Save up to 20%.",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "thrive-sale-5",
       "store": "Thrive Causemetics",
-      "description": "Play Pause 20% OFF SITEWIDE. Use code SURPRISE20 at checko",
+      "description": "Guide is here. Save up to 20%.",
       "detail": "",
       "category": "Beauty",
       "url": "https://thrivecausemetics.ca/collections/save-on-select-products",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -257,117 +267,97 @@
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "softmoc-sale-1",
       "store": "SoftMoc",
-      "description": "ow Warehouse Sale - Up to 60% Off | Shop Now Holiday Gift Guide | Shop",
+      "description": "Up to 50% Off Select UGGs! | Shop Now Last Minute G",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "softmoc-sale-2",
       "store": "SoftMoc",
-      "description": "ehouse Sale - Up to 60% Off | Shop Now Holiday Gift Guide | Shop N",
+      "description": "ow Warehouse Sale - Up to 60% Off | Shop Now Up to 50% Off Select UGGs!",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "softmoc-sale-3",
       "store": "SoftMoc",
-      "description": "ow Warehouse Sale - Up to 60% Off | Shop Now Holiday Gift Guide |",
+      "description": "60% Off | Shop Now Up to 50% Off Select UGGs! | Shop Now \u2715",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "softmoc-sale-4",
       "store": "SoftMoc",
-      "description": "ehouse Sale - Up to 60% Off | Shop Now Holiday Gift Guide | Shop",
+      "description": "Up to 50% Off Select UGGs! | Shop Now Last Minute Gifts? Shop G",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "softmoc-sale-5",
       "store": "SoftMoc",
-      "description": "Warehouse Sale - Up to 60% Off | Shop Now",
+      "description": "ehouse Sale - Up to 60% Off | Shop Now Up to 50% Off Select UGGs! |",
       "detail": "",
       "category": "Footwear",
       "url": "https://www.softmoc.com/ca/clearance",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "knix-sale-0",
       "store": "Knix",
-      "description": "More, The Merrier: 15% off 3+ | 20% off 5+ sitewide",
+      "description": "r End Sale is Here: 20% Off* Sitewide",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "knix-sale-1",
       "store": "Knix",
-      "description": "rrier: 15% off 3+ | 20% off 5+ sitewide",
+      "description": "Last Call: Up to 70% off",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "knix-sale-2",
       "store": "Knix",
-      "description": "HQ Picks: 15% off Quintessential Sleep Set",
+      "description": "r End Sale is Here: 20% Off* Sitewide Underwear starting at $9 Cont",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
       "id": "knix-sale-3",
       "store": "Knix",
-      "description": "Up to 70% off. New styles added. Limited quantities.",
+      "description": "r End Sale is Here: 20% Off* Sitewide Underwear starting at $9",
       "detail": "",
       "category": "Women's Clothing",
       "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-12-14",
-      "status": "active"
-    },
-    {
-      "id": "knix-sale-4",
-      "store": "Knix",
-      "description": "Up to 70% off. New styles added. Limited quantiti",
-      "detail": "",
-      "category": "Women's Clothing",
-      "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-12-14",
-      "status": "active"
-    },
-    {
-      "id": "knix-sale-5",
-      "store": "Knix",
-      "description": "More, The Merrier: 15% off 3+ | 20% off 5+ sitewide Order by Dec 21",
-      "detail": "",
-      "category": "Women's Clothing",
-      "url": "https://knix.ca/pages/last-call",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -377,7 +367,7 @@
       "detail": "",
       "category": "Footwear",
       "url": "https://www.callitspring.com/collections/sale",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     },
     {
@@ -387,12 +377,12 @@
       "detail": "",
       "category": "Menswear",
       "url": "https://www.mooresclothing.ca/c/sale/all-clearance",
-      "scraped_date": "2026-12-14",
+      "scraped_date": "2026-12-20",
       "status": "active"
     }
   ],
-  "last_updated": "2026-12-14",
-  "total_sales": 39,
+  "last_updated": "2026-12-20",
+  "total_sales": 38,
   "stores": [
     "Tip Top Tailor",
     "Mark's",
